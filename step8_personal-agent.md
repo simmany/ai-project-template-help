@@ -2,7 +2,7 @@
 
 퍼스널 에이전트를 쓰는 사람만 하는 단계입니다. 쓰지 않는다면 7단계까지가 끝입니다.
 
-퍼스널 에이전트와 작업 에이전트의 뜻은 [용어집](https://github.com/simmany/ai-project-template/blob/v1.12.0/README.md#용어집-glossary)에 있습니다. 폴더가 공유되는 환경에서만 아래 순서를 사용합니다.
+퍼스널 에이전트와 작업 에이전트의 뜻은 [용어집](https://github.com/simmany/ai-project-template/blob/v1.12.1/README.md#용어집-glossary)에 있습니다. 폴더가 공유되는 환경에서만 아래 순서를 사용합니다.
 
 ## 왜 읽게 하나요
 
@@ -80,6 +80,6 @@
 ```
 
 3. 퍼스널 에이전트가 직접 만든 요청은 저장 전 전문을 검토합니다. 지정한 기존 REQ는 변경하지 않습니다. 이미 처리한 항목은 재전송하지 않습니다. 예약, 상태 메모, 미처리 문구만으로 실행하거나 발송하지 않습니다.
-4. 퍼스널 에이전트의 읽기·위임 범위와 작업 에이전트의 파일·실행 권한을 따로 확인합니다. 구체적인 권한과 순서는 [퍼스널 에이전트 지침](https://github.com/simmany/ai-project-template/blob/v1.12.0/PERSONAL-AGENT.md)에 있습니다.
+4. 퍼스널 에이전트의 읽기·위임 범위와 작업 에이전트의 파일·실행 권한을 따로 확인합니다. 구체적인 권한과 순서는 [퍼스널 에이전트 지침](https://github.com/simmany/ai-project-template/blob/v1.12.1/PERSONAL-AGENT.md)에 있습니다.
 
 [처음으로](README.md) · [문제 해결](troubleshooting.md)

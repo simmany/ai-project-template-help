@@ -4,12 +4,12 @@
 
 ## 먼저 요청서 세 칸을 채웁니다
 
-[REQ 양식](https://github.com/simmany/ai-project-template/blob/v1.12.0/workflow/REQ-TEMPLATE.md)을 `workflow/` 안에 복사하고 요청일과 그날의 다음 번호를 씁니다. 그날 처음 쓰는 요청서는 `001`이고, 예시 `2026-12-20_REQ-002.md`는 12월 20일의 두 번째 요청서입니다. 3·4단계에서 만든 실제 파일명에 맞춰 경로를 고칩니다.
+[REQ 양식](https://github.com/simmany/ai-project-template/blob/v1.12.1/workflow/REQ-TEMPLATE.md)을 `workflow/` 안에 복사하고 요청일과 그날의 다음 번호를 씁니다. 그날 처음 쓰는 요청서는 `001`이고, 예시 `2026-12-20_REQ-002.md`는 12월 20일의 두 번째 요청서입니다. 3·4단계에서 만든 실제 파일명에 맞춰 경로를 고칩니다.
 
 ```markdown
 # 목표 (Objective)
 
-가람물류 인재개발팀장이 교육 일정을 결정할 수 있게 한다.
+가람물류 인재개발팀장이 신입 사원 AI 교육을 할지와 그 일정을 결정할 수 있게 한다.
 
 # 컨텍스트 (Context)
 
@@ -33,7 +33,7 @@
 
 ## 처리 결과와 본문을 함께 확인합니다
 
-[RES 양식](https://github.com/simmany/ai-project-template/blob/v1.12.0/workflow/RES-TEMPLATE.md)은 실행 이력 밖에 둡니다. 에이전트는 `workflow/history/2026-12-20_RES-002.md`에 실제 처리 내용을 적습니다. 이곳에서 원 요청까지는 `../2026-12-20_REQ-002.md`, 목차까지는 `../../project/목차.md`입니다.
+[RES 양식](https://github.com/simmany/ai-project-template/blob/v1.12.1/workflow/RES-TEMPLATE.md)은 실행 이력 밖에 둡니다. 에이전트는 `workflow/history/2026-12-20_RES-002.md`에 실제 처리 내용을 적습니다. 이곳에서 원 요청까지는 `../2026-12-20_REQ-002.md`, 목차까지는 `../../project/목차.md`입니다.
 
 | 확인 위치 | 확인할 것 |
 |---|---|

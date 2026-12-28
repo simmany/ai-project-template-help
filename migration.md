@@ -1,15 +1,26 @@
-# 이전 판에서 v1.12로 옮기기
+# 이전 판에서 v1.12.1로 옮기기
 
 기존 프로젝트가 있으면 **원본을 보존하고 복제본에서** 시작합니다. 이 안내는 수동 이관 절차입니다. 빈 템플릿으로 새 과제를 시작하면 이관은 필요 없습니다. 쓰던 폴더를 옮기지 않고 그 판 그대로 계속 써도 됩니다.
+
+## v1.12.0에서 옮기기
+
+`project/`에 의뢰서(`BRIEF.md`)가 생기고 `input/`의 목록 양식이 없어졌습니다. 규칙도 하나 늘었습니다. 의뢰서의 목표나 '있으면 안 되는 것'과 부딪히는 요청을 받으면 에이전트가 만들기 전에 묻습니다.
+
+쓰던 폴더를 그대로 써도 됩니다. 아래 1번만 해도 에이전트는 `project/OBJECTIVE.md`, `project/CRITERIA.md`, `project/ARCHITECTURE.md`를 그대로 읽습니다. 다만 두 파일을 그대로 쓸 때도 부딪히는 요청에 먼저 묻는지는 확인하지 않았습니다. 옮기려면 복제본에서 아래를 합니다.
+
+1. `AGENTS.md`, `README.md`, `rules/workflow.md`, `skills/prd-interview/SKILL.md`를 새 판의 것으로 바꿉니다. 하네스를 설치했다면 `AGENTS.md` 끝의 블록을 옮겨 적습니다.
+2. 새 판의 `project/BRIEF.md`를 넣고, `OBJECTIVE.md`의 글은 목표 절에, `CRITERIA.md`의 글은 기준 절에 옮깁니다. 옮긴 두 파일은 복제본의 `project/`에서 지웁니다(원본 폴더에는 남아 있습니다). 두 곳에 두면 한쪽만 고치기 쉽습니다. 이미 쓴 업무요청서나 처리 결과에 두 파일로 가는 링크가 있으면 그 링크는 열리지 않게 됩니다. 그런 기록이 많으면 옮기지 말고 두 파일을 그대로 씁니다.
+3. `ARCHITECTURE.md`는 이름을 바꾸지 않아도 됩니다.
+4. `input/README-TEMPLATE.md`는 새 판에 없습니다. 지워도 되고 두어도 됩니다. 직접 만든 `input/README.md`는 그대로 둡니다.
 
 ## v1.11에서 옮기기
 
 쓰던 폴더의 복제본에서 아래를 합니다.
 
 1. **그대로 둡니다.** `input/`, `workflow/`의 REQ와 RES, `output/`의 결과물, `blueprints/`의 옛 설계서, `codebase/`, `_workspace/`와 숨김 폴더(`.claude`, `.agents`, `.codex`)는 지우거나 이름을 바꾸지 않습니다. 예전 절 이름(참고 자료, 요청 사항)과 `작성: 개인 에이전트 이름`이 적힌 REQ도 고치지 않습니다. 에이전트와 기록 점검기가 그대로 읽습니다.
-2. **새 판의 것으로 바꿉니다.** `AGENTS.md`, `PERSONAL-AGENT.md`, `README.md`, `rules/coding.md`와 `rules/coding/`, `workflow/`의 두 양식, `input/README-TEMPLATE.md`, `tools/`. 새로 넣는 것은 `rules/workflow.md`, `rules/skills.md`, `skills/`의 폴더 둘, `project/`입니다. `PERSONAL-AGENT.md`의 등록 두 줄은 새 파일에 옮겨 적습니다. 하네스를 설치했다면 `CLAUDE.md`와 `AGENTS.md` 끝의 블록도 옮깁니다.
-3. **사람이 정한 것을 `project/`로 옮깁니다.** 옛 `AGENTS.md`의 '프로젝트별 업무 원칙'에 적은 것은 `project/OBJECTIVE.md`에, `criteria/`에 직접 적은 기준은 `project/CRITERIA.md`에, `skills/`에 직접 만든 절차는 `project/`에 옮깁니다. `rules/`에 둔 목차와 페르소나는 옮겨도 되고 그대로 두어도 됩니다.
-4. **옛 판이 넣어 준 규칙은 뺍니다.** `rules/`의 `blueprint.md`, `document.md`, `versioning.md`가 남아 있으면 에이전트가 옛 규칙까지 함께 읽습니다. 직접 고친 문장이 있으면 `project/`에 옮긴 뒤 뺍니다. `skills/`의 `blueprint.md`, `coding.md`, `document.md`, `blueprints/`, `criteria/`, `help/`, `tools/setup/`의 `check.sh`, `check.ps1`, `harness.md`도 새 판에 없습니다.
+2. **새 판의 것으로 바꿉니다.** `AGENTS.md`, `PERSONAL-AGENT.md`, `README.md`, `rules/coding.md`와 `rules/coding/`, `workflow/`의 두 양식, `tools/`. 새로 넣는 것은 `rules/workflow.md`, `rules/skills.md`, `skills/`의 폴더 둘, `project/BRIEF.md`입니다. `PERSONAL-AGENT.md`의 등록 두 줄은 새 파일에 옮겨 적습니다. 하네스를 설치했다면 `CLAUDE.md`와 `AGENTS.md` 끝의 블록도 옮깁니다.
+3. **사람이 정한 것을 `project/`로 옮깁니다.** 옛 `AGENTS.md`의 '프로젝트별 업무 원칙'에 적은 것은 `project/BRIEF.md`의 목표 절에, `criteria/`에 직접 적은 기준은 그 파일의 기준 절에, `skills/`에 직접 만든 절차는 `project/`에 옮깁니다. `rules/`에 둔 목차와 페르소나는 옮겨도 되고 그대로 두어도 됩니다.
+4. **옛 판이 넣어 준 규칙은 뺍니다.** `rules/`의 `blueprint.md`, `document.md`, `versioning.md`가 남아 있으면 에이전트가 옛 규칙까지 함께 읽습니다. 직접 고친 문장이 있으면 `project/`에 옮긴 뒤 뺍니다. `skills/`의 `blueprint.md`, `coding.md`, `document.md`, `blueprints/`, `criteria/`, `help/`, `tools/setup/`의 `check.sh`, `check.ps1`, `harness.md`와 `input/README-TEMPLATE.md`도 새 판에 없습니다.
 5. 앞으로도 계속 고칠 결과물이라면 옮긴 폴더에서 "이 결과물의 옛 설계서를 읽고 지금 모습을 `_workspace/memory/STRUCTURE.md`에 정리해줘"라고 보냅니다. 옛 설계서는 그대로 남습니다.
 
 아래는 v1.10이나 그 이전 판에서 옮길 때의 절차입니다. 새 템플릿에서 시작하므로 위의 1~5번은 따로 하지 않습니다.
@@ -28,7 +39,7 @@
 ## 2. 지침을 합칩니다
 
 1. 새 템플릿을 작업 사본으로 씁니다. 옛 `AGENTS.md`에 적어 둔 업무 목적·우선순위·위임 범위를 `project/`로 옮깁니다. 직접 편집한 문구와 `PERSONAL-AGENT.md`의 등록·권한을 보존합니다. 옛 기록 규칙과 새 지침을 동시에 활성화하지 않습니다.
-2. `rules/`에 뒤섞인 내용을 구분합니다. 이 프로젝트의 목표는 `project/OBJECTIVE.md`, 결과물이 통과할 기준은 `project/CRITERIA.md`, 정해 둔 설계는 `project/ARCHITECTURE.md`에 둡니다. 직접 만든 규칙은 여러 프로젝트에 두루 쓰는 것이라도 `project/`에 둡니다. `rules/`는 APT가 제공하는 규칙의 자리입니다. 예전 기술 기본값은 적용 조건과 벗어날 근거를 확인합니다.
+2. `rules/`에 뒤섞인 내용을 구분합니다. 이 프로젝트의 목표와 결과물이 통과할 기준은 `project/BRIEF.md`, 정해 둔 설계는 `project/architecture.md`에 둡니다. 직접 만든 규칙은 여러 프로젝트에 두루 쓰는 것이라도 `project/`에 둡니다. `rules/`는 APT가 제공하는 규칙의 자리입니다. 예전 기술 기본값은 적용 조건과 벗어날 근거를 확인합니다.
 3. 원본, 작업 자료, 기존 프로그램, 결과물, 처리 이력을 복사합니다. 링크 기준이 달라진 파일은 사람이 확인한 복제본에서만 조정합니다.
 
 ## 3. 요청과 결과를 분리합니다
@@ -43,7 +54,7 @@
 
 ## 4. 기존 결과물의 판본을 보존합니다
 
-1. [버전 규칙](https://github.com/simmany/ai-project-template/blob/v1.12.0/rules/workflow.md#버전)을 따릅니다. 기존 `_v01`·`_v02` 파일과 이전 RES는 이름과 내용을 유지합니다. 일련번호만으로 변경의 의미를 추정하지 않습니다.
+1. [버전 규칙](https://github.com/simmany/ai-project-template/blob/v1.12.1/rules/workflow.md#버전)을 따릅니다. 기존 `_v01`·`_v02` 파일과 이전 RES는 이름과 내용을 유지합니다. 일련번호만으로 변경의 의미를 추정하지 않습니다.
 2. 이미 세 자리 버전을 쓰면 그 번호를 이어 갑니다. 별도 버전 정책이 없으면 현재 유효한 옛 파일을 `1.0.0` 기준으로 삼고, 다음 RES에 원래 경로와 기준 번호를 함께 적습니다. 예를 들어 `보고서_v02.md`가 기준판일 때 오탈자만 고친 새 파일은 `보고서_v1.0.1.md`입니다. 기존 번호와 충돌할 때는 먼저 어떤 계보를 잇는지 확인합니다.
 3. Git으로 전환한다면 `project/`에 그렇게 적고, 기존 파일과 참조를 보존하고, 허용된 범위에서 고정 경로의 기준판을 먼저 커밋한 뒤 수정합니다. Git에서 파일 방식으로 옮기면 확인한 버전과 커밋에서 기준판을 새 이름으로 꺼냅니다. 기존 파일에 덮어쓰지 않습니다.
 4. 저장소의 일부만 복사할 때에는 과거 커밋이 함께 복사되는지 확인합니다. 이력이 빠진 사본은 실제로 접근할 수 있는 이전 판본과 복구 위치를 기록합니다.
@@ -57,4 +68,4 @@
 - [ ] 결과물·기록·현황의 링크가 열립니다. 불확실한 옛 기록을 자동으로 성공 처리하지 않습니다.
 - [ ] 별도 복제본에서 history를 비워도 REQ와 입력은 그대로이며 실행할 요청을 직접 지정할 수 있습니다.
 
-필요할 때 [기록 점검기](https://github.com/simmany/ai-project-template/blob/v1.12.0/tools/checks/README.md)를 사용합니다. 원본으로 되돌아가려면 사본에서 추가한 작업을 먼저 별도로 보존하고 이관 전 프로젝트를 다시 엽니다. 자동 이관·자동 삭제 기능은 포함하지 않았습니다.
+필요할 때 [기록 점검기](https://github.com/simmany/ai-project-template/blob/v1.12.1/tools/checks/README.md)를 사용합니다. 원본으로 되돌아가려면 사본에서 추가한 작업을 먼저 별도로 보존하고 이관 전 프로젝트를 다시 엽니다. 자동 이관·자동 삭제 기능은 포함하지 않았습니다.
