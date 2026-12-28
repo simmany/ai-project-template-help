@@ -9,7 +9,7 @@
 | `rules/` | APT가 제공하는 일반 규칙. APT 스킬의 인덱스(`skills.md`)도 여기에 있습니다 | 고치지 않습니다 |
 | `skills/` | APT가 제공하는 최소한의 스킬(APT 스킬) | 혼자 적기 어려울 때 에이전트가 하나씩 물어 `project/`를 채웁니다 |
 
-서로 다르면 `AGENTS.md`, 이번 업무요청서, `project/`, `rules/`, `skills/` 순으로 따릅니다. 에이전트는 `project/`와 `rules/` 바로 아래의 파일을 이름과 상관없이 모두 읽습니다. 하위 폴더의 자료는 연결한 경우에만 봅니다. 목표와 기준을 `OBJECTIVE.md`와 `CRITERIA.md`에 적어 둔 폴더(v1.12.0)와 목차와 페르소나를 `rules/`에 둔 폴더도 그대로 동작합니다. 말의 뜻은 [용어집](https://github.com/simmany/ai-project-template/blob/v1.12.2/README.md#용어집-glossary)에 있습니다.
+서로 다르면 `AGENTS.md`, 이번 업무요청서, `project/`, `rules/`, `skills/` 순으로 따릅니다. 에이전트는 `project/`와 `rules/` 바로 아래의 파일을 이름과 상관없이 모두 읽습니다. 하위 폴더의 자료는 연결한 경우에만 봅니다. 목표와 기준을 `OBJECTIVE.md`와 `CRITERIA.md`에 적어 둔 폴더(v1.12.0)와 목차와 페르소나를 `rules/`에 둔 폴더도 그대로 동작합니다. 말의 뜻은 [용어집](https://github.com/simmany/ai-project-template/blob/v1.12.3/README.md#용어집-glossary)에 있습니다.
 
 ## 의뢰서에 목표와 기준을 적습니다
 
@@ -212,7 +212,7 @@ BRIEF.md의 배경과 문제가 너무 길어졌어. 따로 파일로 빼줘.
 
 ## 스킬을 더하려면
 
-APT 스킬은 `project/`를 채워 주는 인터뷰 스킬 둘뿐입니다. 모든 프로젝트에서 쓰는 개인 스킬과 이 프로젝트에서만 쓰는 프로젝트 스킬은 쓰는 에이전트의 방식대로 사람이 설치하거나 추가합니다. 방법은 에이전트마다 다르고 자주 바뀌므로 공식 문서를 봅니다: [Claude Code](https://code.claude.com/docs/ko/skills), [Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude), [ChatGPT](https://help.openai.com/en/articles/20001066-skills-in-chatgpt), [Codex](https://learn.chatgpt.com/docs/build-skills), [Antigravity](https://antigravity.google/docs/skills).
+APT 스킬은 셋입니다. 둘은 `project/`를 채워 주는 인터뷰 스킬이고, 하나는 계속 쓸 프로그램의 구성을 정하는 [설계 스킬](https://github.com/simmany/ai-project-template/blob/v1.12.3/skills/architecture-design/SKILL.md)입니다. 따로 설치하거나 등록하지 않습니다. 에이전트가 `rules/skills.md`의 표를 보고 필요할 때 엽니다. 모든 프로젝트에서 쓰는 개인 스킬과 이 프로젝트에서만 쓰는 프로젝트 스킬은 쓰는 에이전트의 방식대로 사람이 설치하거나 추가합니다. 방법은 에이전트마다 다르고 자주 바뀌므로 공식 문서를 봅니다: [Claude Code](https://code.claude.com/docs/ko/skills), [Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude), [ChatGPT](https://help.openai.com/en/articles/20001066-skills-in-chatgpt), [Codex](https://learn.chatgpt.com/docs/build-skills), [Antigravity](https://antigravity.google/docs/skills).
 
 ## 왜 규칙을 따로 두나요
 

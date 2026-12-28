@@ -4,7 +4,7 @@
 
 ## 같은 업무에 서로 다른 질문을 던집니다
 
-맥락(context)과 기록(memory)의 뜻은 [용어집](https://github.com/simmany/ai-project-template/blob/v1.12.2/README.md#용어집-glossary)에 있습니다. 맥락 창과 장기 기억처럼 AI에서 두루 쓰는 말은 [용어 정리](glossary.md)를 봅니다.
+맥락(context)과 기록(memory)의 뜻은 [용어집](https://github.com/simmany/ai-project-template/blob/v1.12.3/README.md#용어집-glossary)에 있습니다. 맥락 창과 장기 기억처럼 AI에서 두루 쓰는 말은 [용어 정리](glossary.md)를 봅니다.
 
 | 개념 | 예시 질문 | 실제 확인할 것 |
 |---|---|---|
@@ -12,7 +12,7 @@
 | 맥락 준비 (Context Engineering) | 누가 어떤 정보를 어떤 용도로 제공할까? | `project/`의 의뢰서, 목차와 페르소나, `input/`의 자료, 제외한 범위 |
 | 기록 (Memory) · 지금의 상태 | 다음 담당자가 무엇을 알아야 하나? | `status.md`의 진행 상황, 주요 결정과 이유, 다음 할 일 |
 | 기록 (Memory) · 처리 결과 | 그 요청을 실제로 어떻게 처리했나? | RES의 처리 내용, 확인한 근거와 미확인 범위 |
-| 기록 (Memory) · 지금의 생김새 | 하나를 바꾸면 어디가 같이 바뀌나? | `STRUCTURE.md`. 계속 고쳐 쓸 코드나 근거가 여러 장에 얽힌 문서일 때만 있습니다 |
+| 기록 (Memory) · 구조와 변경 영향 | 하나를 바꾸면 어디가 같이 바뀌나? | `STRUCTURE.md`. 코드에 다음 작업 때 놓치기 쉬운 연결이 있거나, 문서의 근거가 여러 장에 얽혀 있을 때만 있습니다 |
 
 파일이 폴더에 있다는 사실만으로 에이전트가 읽고 적용했다고 볼 수 없습니다. 파일 목록을 봤는지, 내용을 읽었는지, 실제로 어느 부분에 적용했는지를 구분합니다. RES의 ‘적용한 컨텍스트’는 에이전트의 보고이므로 실제 결과물과 대조합니다.
 
@@ -20,8 +20,8 @@
 
 1. 새 요청서에 목적과 필요한 자료, 행동을 적습니다. 요청은 그대로 보존합니다.
 2. `_workspace/drafts/`에서는 처음 해 본 분류, 검산 코드, 버린 가설, 문장 비교표를 자유롭게 다룹니다. 작업실의 자료가 모두 인수 대상인 것은 아닙니다.
-3. `_workspace/memory/STRUCTURE.md`에는 지금의 구조와 이유를 한 화면으로 남깁니다. 구조가 바뀌면 최신 모습으로 고쳐 쓰고 버전을 매기지 않습니다.
-4. `workflow/history/`에는 당시의 보고를 누적하고 `output/`에는 사람에게 전달하는 결과물을 둡니다. 지난 판본은 [버전 규칙](https://github.com/simmany/ai-project-template/blob/v1.12.2/rules/workflow.md#버전)대로 이름에 버전이 붙은 파일로 남습니다.
+3. `_workspace/memory/STRUCTURE.md`에는 하나를 고칠 때 함께 확인할 곳을 필요한 만큼만 남깁니다. 사람이 앞으로도 지키기로 정한 설계는 여기가 아니라 `project/architecture.md`에 둡니다. 구조가 바뀌면 최신 모습으로 고쳐 쓰고 버전을 매기지 않습니다.
+4. `workflow/history/`에는 당시의 보고를 누적하고 `output/`에는 사람에게 전달하는 결과물을 둡니다. 지난 판본은 [버전 규칙](https://github.com/simmany/ai-project-template/blob/v1.12.3/rules/workflow.md#버전)대로 이름에 버전이 붙은 파일로 남습니다.
 5. `_workspace/memory/status.md`는 최신 상태로 갱신합니다. 과거의 다른 판단이 궁금하면 해당 RES를 봅니다.
 
 예를 들어 첫 요청에서는 엑셀 방식이 적합했으나 다섯 번째 요청에서 공동 편집이 필요해졌다고 합시다. RES에는 당시 선택의 이유가 각각 남고, 현황에는 현재 채택한 방식과 다음 할 일만 남습니다.
