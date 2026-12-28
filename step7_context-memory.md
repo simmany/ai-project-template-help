@@ -4,7 +4,7 @@
 
 ## 같은 업무에 서로 다른 질문을 던집니다
 
-맥락(context)과 기록(memory)의 뜻은 [용어집](https://github.com/simmany/ai-project-template/blob/v1.12.1/README.md#용어집-glossary)에 있습니다. 맥락 창과 장기 기억처럼 AI에서 두루 쓰는 말은 [용어 정리](glossary.md)를 봅니다.
+맥락(context)과 기록(memory)의 뜻은 [용어집](https://github.com/simmany/ai-project-template/blob/v1.12.2/README.md#용어집-glossary)에 있습니다. 맥락 창과 장기 기억처럼 AI에서 두루 쓰는 말은 [용어 정리](glossary.md)를 봅니다.
 
 | 개념 | 예시 질문 | 실제 확인할 것 |
 |---|---|---|
@@ -21,7 +21,7 @@
 1. 새 요청서에 목적과 필요한 자료, 행동을 적습니다. 요청은 그대로 보존합니다.
 2. `_workspace/drafts/`에서는 처음 해 본 분류, 검산 코드, 버린 가설, 문장 비교표를 자유롭게 다룹니다. 작업실의 자료가 모두 인수 대상인 것은 아닙니다.
 3. `_workspace/memory/STRUCTURE.md`에는 지금의 구조와 이유를 한 화면으로 남깁니다. 구조가 바뀌면 최신 모습으로 고쳐 쓰고 버전을 매기지 않습니다.
-4. `workflow/history/`에는 당시의 보고를 누적하고 `output/`에는 사람에게 전달하는 결과물을 둡니다. 지난 판본은 [버전 규칙](https://github.com/simmany/ai-project-template/blob/v1.12.1/rules/workflow.md#버전)대로 이름에 버전이 붙은 파일로 남습니다.
+4. `workflow/history/`에는 당시의 보고를 누적하고 `output/`에는 사람에게 전달하는 결과물을 둡니다. 지난 판본은 [버전 규칙](https://github.com/simmany/ai-project-template/blob/v1.12.2/rules/workflow.md#버전)대로 이름에 버전이 붙은 파일로 남습니다.
 5. `_workspace/memory/status.md`는 최신 상태로 갱신합니다. 과거의 다른 판단이 궁금하면 해당 RES를 봅니다.
 
 예를 들어 첫 요청에서는 엑셀 방식이 적합했으나 다섯 번째 요청에서 공동 편집이 필요해졌다고 합시다. RES에는 당시 선택의 이유가 각각 남고, 현황에는 현재 채택한 방식과 다음 할 일만 남습니다.
