@@ -25,4 +25,4 @@
 | 화면이나 저장을 확인할 수 없음 | 계산 함수만 시험했는지, 실제 사용자 경로도 확인했는지 | 미확인을 기록하고 실제 화면·다운로드·재시작을 가능한 환경에서 다시 시험합니다. |
 | 퍼스널 에이전트가 권한을 잘못 이해함 | 이름 등록과 권한 줄, 위임할 대상과 승인 | 이름과 권한을 하나씩 명확히 적습니다. 읽기와 위임, 외부 발송을 각각 확인합니다. |
 
-[첫 화면](README.md) · [기록 점검](https://github.com/simmany/ai-project-template/blob/v1.12.3/tools/checks/README.md)
+[첫 화면](README.md) · [기록 점검](https://github.com/simmany/ai-project-template/blob/v1.12.4/tools/checks/README.md)

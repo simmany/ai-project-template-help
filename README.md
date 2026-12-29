@@ -1,6 +1,6 @@
 # ai-project-template 안내
 
-[ai-project-template](https://github.com/simmany/ai-project-template/tree/v1.12.3)(닉네임 APT)을 따라 하며 익히는 안내입니다. 프로젝트로 쓸 폴더는 템플릿 저장소에서 받고, 이 저장소는 읽기만 합니다. 내려받아 프로젝트 폴더에 넣지 않습니다.
+[ai-project-template](https://github.com/simmany/ai-project-template/tree/v1.12.4)(닉네임 APT)을 따라 하며 익히는 안내입니다. 프로젝트로 쓸 폴더는 템플릿 저장소에서 받고, 이 저장소는 읽기만 합니다. 내려받아 프로젝트 폴더에 넣지 않습니다.
 
 ## 단계별 실습
 
@@ -21,8 +21,8 @@
 
 - [의뢰서(`BRIEF.md`) 쓰는 법](brief.md) — 채우기, 고치기, 길어진 절을 파일로 나누기
 - [막혔을 때](troubleshooting.md)
-- [이전 판에서 v1.12.3으로 옮기기](migration.md)
-- [용어 정리](glossary.md) — AI에서 두루 쓰는 말. APT에서 쓰는 말은 [템플릿의 용어집](https://github.com/simmany/ai-project-template/blob/v1.12.3/README.md#용어집-glossary)에 있습니다.
+- [이전 판에서 v1.12.4로 옮기기](migration.md)
+- [용어 정리](glossary.md) — AI에서 두루 쓰는 말. APT에서 쓰는 말은 [템플릿의 용어집](https://github.com/simmany/ai-project-template/blob/v1.12.4/README.md#용어집-glossary)에 있습니다.
 - [수업 실습](practice/README.md) — 준비된 폴더 네 개로 비교하는 실습
 - [산업·기술 동향 보고서 예시](research-example.md)
 - [하네스 설치하기](harness.md) (선택)
@@ -30,5 +30,5 @@
 
 ## 버전과 라이선스
 
-- 이 안내는 템플릿 v1.12.3에 맞춘 것입니다. 두 저장소의 버전은 같은 번호를 씁니다.
+- 이 안내는 템플릿 v1.12.4에 맞춘 것입니다. 두 저장소의 버전은 같은 번호를 씁니다.
 - MIT 라이선스입니다. 전문은 [LICENSE](LICENSE)에 있습니다. 저작권자: Su-Ho Yoo
