@@ -11,7 +11,7 @@ AGENTS.md를 먼저 읽고, 신입사원 AI 교육 제안서 초안을 만들어
 
 ## 무엇이 생겼는지 직접 확인하세요
 
-결과물의 이름에는 버전이 붙습니다. 뜻은 [버전 규칙](https://github.com/simmany/ai-project-template/blob/v1.12.4/rules/workflow.md#버전)에 있습니다. 폴더를 Git으로 관리한다면 `project/`에 그렇게 적어 둡니다. 그러면 이름에 버전을 붙이지 않고 커밋으로 판본을 구분합니다. 근거가 여러 장에 얽힌 문서라면 `_workspace/memory/STRUCTURE.md`(하나를 고치면 어디가 함께 바뀌는지 적은 기록)도 생길 수 있습니다.
+결과물의 이름에는 버전이 붙습니다. 뜻은 [버전 규칙](https://github.com/simmany/ai-project-template/blob/v1.13.0/.apt/rules/workflow.md#버전)에 있습니다. 폴더를 Git으로 관리한다면 `PROJECT.md`에 그렇게 적어 둡니다. 그러면 이름에 버전을 붙이지 않고 커밋으로 판본을 구분합니다. 근거가 여러 장에 얽힌 문서라면 `_workspace/memory/STRUCTURE.md`(하나를 고치면 어디가 함께 바뀌는지 적은 기록)도 생길 수 있습니다.
 
 | 확인할 파일 | 확인할 내용 |
 |---|---|
@@ -19,6 +19,7 @@ AGENTS.md를 먼저 읽고, 신입사원 AI 교육 제안서 초안을 만들어
 | `workflow/history/YYYY-MM-DD_RES-001.md` | 같은 날짜와 번호에 `## 요청1`이 있고 어떤 자료를 실제로 썼는지 확인할 수 있습니다. |
 | `output/교육제안서_v1.0.0.md` | 실제 읽을 수 있는 본문이 있습니다. 파일명은 주제에 따라 달라집니다. |
 | `_workspace/memory/status.md` | 진행 상황, 주요 결정과 다음 할 일을 바로 찾을 수 있습니다. |
+| `_workspace/drafts/YYYY-MM-DD_REQ-001/` | 에이전트가 새로 정한 것이 있으면 작업 메모가 있습니다. 무엇을 왜 그렇게 정했는지 볼 수 있습니다. 정할 것이 없었다면 없을 수도 있습니다. |
 
 대화에 “완료”라고 적혀 있어도 직접 폴더를 확인합니다. 쓰기 권한이 없다면 반환된 파일과 로컬에 저장된 파일을 구분합니다.
 
