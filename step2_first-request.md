@@ -11,7 +11,7 @@ AGENTS.md를 먼저 읽고, 신입사원 AI 교육 제안서 초안을 만들어
 
 ## 무엇이 생겼는지 직접 확인하세요
 
-결과물의 이름에는 버전이 붙습니다. 뜻은 [버전 규칙](https://github.com/simmany/ai-project-template/blob/v1.13.0/.apt/rules/workflow.md#버전)에 있습니다. 폴더를 Git으로 관리한다면 `PROJECT.md`에 그렇게 적어 둡니다. 그러면 이름에 버전을 붙이지 않고 커밋으로 판본을 구분합니다. 근거가 여러 장에 얽힌 문서라면 `_workspace/memory/STRUCTURE.md`(하나를 고치면 어디가 함께 바뀌는지 적은 기록)도 생길 수 있습니다.
+결과물의 이름에는 버전이 붙습니다. 뜻은 [버전 규칙](https://github.com/simmany/ai-project-template/blob/v1.13.1/.apt/rules/workflow.md#버전)에 있습니다. 폴더를 Git으로 관리한다면 `PROJECT.md`에 그렇게 적어 둡니다. 그러면 이름에 버전을 붙이지 않고 커밋으로 판본을 구분합니다. 근거가 여러 장에 얽힌 문서라면 `_workspace/memory/STRUCTURE.md`(하나를 고치면 어디가 함께 바뀌는지 적은 기록)도 생길 수 있습니다.
 
 | 확인할 파일 | 확인할 내용 |
 |---|---|

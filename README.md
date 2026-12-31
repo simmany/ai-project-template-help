@@ -1,6 +1,6 @@
 # ai-project-template 안내
 
-[ai-project-template](https://github.com/simmany/ai-project-template/tree/v1.13.0)(닉네임 APT)을 따라 하며 익히는 안내입니다. 프로젝트로 쓸 폴더는 템플릿 저장소에서 받고, 이 저장소는 읽기만 합니다. 내려받아 프로젝트 폴더에 넣지 않습니다.
+[ai-project-template](https://github.com/simmany/ai-project-template/tree/v1.13.1)(APT)는 AI 에이전트와 함께 일하기 위한 프로젝트 폴더 템플릿입니다. 목표와 자료를 정리하고, 대화나 도구가 바뀌면 지난 요청과 확인한 결과를 찾아 이어갈 때 씁니다. 프로젝트로 쓸 폴더는 템플릿 저장소에서 받고, 이 저장소는 읽기만 합니다. 내려받아 프로젝트 폴더에 넣지 않습니다.
 
 ## 단계별 실습
 
@@ -21,7 +21,7 @@
 
 - [`PROJECT.md` 쓰는 법](brief.md) — 채우기, 꼭 읽을 자료 적기, 이번만 쓸 것과 계속 지킬 것, 길어진 절을 파일로 나누기
 - [막혔을 때](troubleshooting.md)
-- [이전 판에서 v1.13.0으로 옮기기](migration.md)
+- [이전 판에서 v1.13.1로 옮기기](migration.md)
 - [용어 정리](glossary.md) — APT에서 쓰는 말과 AI에서 두루 쓰는 말
 - [수업 실습](practice/README.md) — 준비된 폴더 네 개로 비교하는 실습
 - [산업·기술 동향 보고서 예시](research-example.md)
@@ -30,5 +30,5 @@
 
 ## 버전과 라이선스
 
-- 이 안내는 템플릿 v1.13.0에 맞춘 것입니다. 두 저장소의 버전은 같은 번호를 씁니다.
+- 이 안내는 템플릿 v1.13.1에 맞춘 것입니다. 두 저장소의 버전은 같은 번호를 씁니다.
 - MIT 라이선스입니다. 전문은 [LICENSE](LICENSE)에 있습니다. 저작권자: Su-Ho Yoo

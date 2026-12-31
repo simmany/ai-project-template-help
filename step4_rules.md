@@ -53,7 +53,7 @@
 
 ## 목차와 페르소나를 만듭니다
 
-설계는 직접 써서 넣어도 되지만, 처음에는 에이전트에게 초안을 만들게 하는 편이 쉽습니다. 앞으로 쓸 기준을 만들어 달라고 하는 요청을 메타 프롬프트라고 부릅니다. 보고서, 기획서, 제안서, 사업계획서 같은 문서에는 세 가지를 만들어 둡니다. 결과물의 품질을 고르게 잡아 주는 세 가지 장치입니다.
+설계는 직접 써서 넣어도 되지만, 처음에는 에이전트에게 초안을 만들게 하는 편이 쉽습니다. 앞으로 쓸 기준을 만들어 달라고 하는 요청을 메타 프롬프트라고 부릅니다. 이번 제안서에서는 아래 세 가지를 써 봅니다. 다른 문서에서는 필요한 것만 고르거나 이미 쓰는 설계를 그대로 사용하세요.
 
 - 목차: 문서의 뼈대
 - 작가 페르소나: 이 문서를 쓰는 사람이 어떤 전문가이고 어떤 말투로 쓰는지 적은 글
@@ -135,6 +135,8 @@ design/목차.md의 목차로 제안서를 쓸 작가 페르소나를 만들어�
 ```
 PROJECT.md의 설계 절에, 제안서를 쓰거나 고칠 때는 design/의 목차와 두 페르소나를 먼저 읽고 따르라고 적어줘. 세 파일의 경로를 링크로 넣고, 주석과 나머지 절은 그대로 둬.
 ```
+
+실제 이름에 공백이 있으면 `[작가 페르소나](<design/작가 페르소나.md>)`처럼 경로를 꺾쇠로 감쌉니다. 수업 ZIP처럼 공백이 없는 파일은 `[작가 페르소나](design/작가페르소나.md)`로 연결합니다.
 
 목표, 기준, 목차, 페르소나와 자료가 폴더에 있으므로 이번에는 한 문장만 보냅니다.
 
@@ -219,7 +221,7 @@ PROJECT.md의 배경이 너무 길어졌어. design/에 따로 파일로 빼고,
 
 ## 스킬을 더하려면
 
-APT 스킬은 셋입니다. 둘은 목표와 문서 설계를 하나씩 물어 정리하는 인터뷰 스킬이고, 하나는 프로그램의 구성이 필요할 때 안을 세우는 [설계 스킬](https://github.com/simmany/ai-project-template/blob/v1.13.0/.apt/skills/architecture-design/SKILL.md)입니다. 따로 설치하거나 등록하지 않습니다. 에이전트가 `.apt/rules/skills.md`의 표를 보고 필요할 때 엽니다. 모든 프로젝트에서 쓰는 개인 스킬과 이 프로젝트에서만 쓰는 프로젝트 스킬은 쓰는 에이전트의 방식대로 사람이 설치하거나 추가합니다. `.apt/`에는 넣지 않습니다. 방법은 에이전트마다 다르고 자주 바뀌므로 공식 문서를 봅니다: [Claude Code](https://code.claude.com/docs/ko/skills), [Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude), [ChatGPT](https://help.openai.com/en/articles/20001066-skills-in-chatgpt), [Codex](https://learn.chatgpt.com/docs/build-skills), [Antigravity](https://antigravity.google/docs/skills).
+APT 스킬은 셋입니다. 둘은 목표와 문서 설계를 하나씩 물어 정리하는 인터뷰 스킬이고, 하나는 프로그램의 구성이 필요할 때 안을 세우는 [설계 스킬](https://github.com/simmany/ai-project-template/blob/v1.13.1/.apt/skills/architecture-design/SKILL.md)입니다. 따로 설치하거나 등록하지 않습니다. 에이전트가 `.apt/rules/skills.md`의 표를 보고 필요할 때 엽니다. 모든 프로젝트에서 쓰는 개인 스킬과 이 프로젝트에서만 쓰는 프로젝트 스킬은 쓰는 에이전트의 방식대로 사람이 설치하거나 추가합니다. `.apt/`에는 넣지 않습니다. 방법은 에이전트마다 다르고 자주 바뀌므로 공식 문서를 봅니다: [Claude Code](https://code.claude.com/docs/ko/skills), [Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude), [ChatGPT](https://help.openai.com/en/articles/20001066-skills-in-chatgpt), [Codex](https://learn.chatgpt.com/docs/build-skills), [Antigravity](https://antigravity.google/docs/skills).
 
 ## 왜 따로 적어 두나요
 

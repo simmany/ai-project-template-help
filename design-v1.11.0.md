@@ -1,5 +1,7 @@
 # ai-project-template v1.11 개편 설계안 · 최종본 v1.11.0
 
+> **v1.11 당시의 기록입니다.** v1.13.1의 폴더 구성과 사용법은 [현재 안내](README.md)에서 확인하세요.
+
 **사람이 맥락을 준비하고, 에이전트가 적용 근거를 남기며, 다음 담당자가 결과물을 고칠 수 있게 한다.**
 
 2026년 12월 20일　·　[v1.10 기준 커밋 bd6a0e8](https://github.com/simmany/ai-project-template/tree/bd6a0e8e0961386ba9e36eb3608cf80130cd0bd5)　·　적용 대상 `ai-project-template_v1.11.0.zip`
